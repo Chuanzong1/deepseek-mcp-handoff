@@ -1,0 +1,6 @@
+interface:
+  display_name: "DeepSeek 编程协作"
+  short_description: "大任务按需委派 DeepSeek 生成补丁，小任务保持 GPT 直接完成"
+  default_prompt: "使用 $deepseek-coding 判断这个任务是否值得协作，并在有收益时委派实现。"
+policy:
+  allow_implicit_invocation: true
